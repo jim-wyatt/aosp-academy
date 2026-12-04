@@ -4,10 +4,12 @@
 """
 import argparse
 import re
+import shutil
 import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
@@ -74,6 +76,20 @@ class NewApp(unittest.TestCase):
                 self.assertNotIn("{{", f.read_text(encoding="utf-8"), f)
             gradle = (Path(d) / "app" / "build.gradle.kts").read_text(encoding="utf-8")
             self.assertIn(f"compileSdk = {core.pins()['appTemplate']['compileSdk']}", gradle)
+
+    def test_template_skips_ide_leftovers(self):
+        # An IDE importing the template as a Gradle project leaves binary .gradle/ files in it.
+        from aosp_academy import newapp
+        with tempfile.TemporaryDirectory() as t, tempfile.TemporaryDirectory() as d:
+            shutil.copytree(newapp.TEMPLATE, t, dirs_exist_ok=True)
+            (Path(t) / ".gradle" / "9.8.1").mkdir(parents=True, exist_ok=True)
+            (Path(t) / ".gradle" / "9.8.1" / "fileHashes.lock").write_bytes(b"\x03\xdd\x57\xd1")
+            (Path(t) / "app" / "build").mkdir(exist_ok=True)
+            (Path(t) / "app" / "build" / "x.bin").write_bytes(b"\xff\xfe")
+            with mock.patch.object(newapp, "TEMPLATE", Path(t)):
+                rel = {f.relative_to(d).as_posix() for f in newapp.render(Path(d), "com.example.demo", "Demo")}
+            self.assertFalse(any(r.startswith(".gradle/") or "/build/" in r for r in rel), rel)
+            self.assertIn(".gitignore", rel)
 
     def test_template_gradle_matches_the_archive_pin(self):
         t = core.pins()["appTemplate"]

@@ -50,6 +50,10 @@ def render(dest: Path, package: str, name: str) -> list[Path]:
     values = {**{k: str(v) for k, v in pins()["appTemplate"].items() if not k.startswith("_")}, "package": package, "name": name}
     written = []
     for src in sorted(p for p in TEMPLATE.rglob("*") if p.is_file()):
+        # The template has no dot-files of its own (gitignore is stored without the dot), so anything under a
+        # dot or cache folder is a leftover, e.g. .gradle/ from an IDE importing the template: never copy it.
+        if any(part.startswith(".") or part in ("build", "__pycache__") for part in src.relative_to(TEMPLATE).parts):
+            continue
         rel = src.relative_to(TEMPLATE).as_posix()
         rel = rel.replace("PACKAGE", package.replace(".", "/"))
         if rel == "gitignore":

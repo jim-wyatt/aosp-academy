@@ -14,5 +14,15 @@
   "search.exclude": {
     "work": true
   },
-  "git.ignoreLimitWarning": true
+  "git.ignoreLimitWarning": true,
+  // The new-app template is full of {{placeholders}}: importing it as a Gradle project fails and leaves a
+  // .gradle/ cache behind. These are the extension's defaults plus the template and work/.
+  "java.import.exclusions": [
+    "**/node_modules/**",
+    "**/.metadata/**",
+    "**/archetype-resources/**",
+    "**/META-INF/maven/**",
+    "**/aosp_academy/templates/**",
+    "**/work/**"
+  ]
 }
