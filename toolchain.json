@@ -34,23 +34,23 @@
   ],
   "androidSdk": {
     "cmdlineTools": {
-      "version": "23.0",
+      "version": "24.0",
       "_note": "Per host OS, SHA-1 from Google's repository2-3.xml (the publisher's own checksum).",
       "windows": {
-        "url": "https://dl.google.com/android/repository/commandlinetools-win-16111833_latest.zip",
-        "sha1": "57d04f2d75eb8e8fffc5000a987e5de4b5a63e9d"
+        "url": "https://dl.google.com/android/repository/commandlinetools-win-17093898_latest.zip",
+        "sha1": "967ec3b35648fec8bb5720e2745b04073767a1ce"
       },
       "linux": {
-        "url": "https://dl.google.com/android/repository/commandlinetools-linux-16111833_latest.zip",
-        "sha1": "e025545c62a8e64c7559119566a569fb1dec5f60"
+        "url": "https://dl.google.com/android/repository/commandlinetools-linux-17093898_latest.zip",
+        "sha1": "004febf4fc1c08a429c3a8bb9811ce5b48c69652"
       },
       "mac-x64": {
-        "url": "https://dl.google.com/android/repository/commandlinetools-mac_x86_64-16111833_latest.zip",
-        "sha1": "112cf9618794a997ff273537d55bee02c22abffe"
+        "url": "https://dl.google.com/android/repository/commandlinetools-mac_x86_64-17093898_latest.zip",
+        "sha1": "cb496b3939f2e07eb999cf766d5201641c485d2f"
       },
       "mac-arm64": {
-        "url": "https://dl.google.com/android/repository/commandlinetools-mac_arm64-16111833_latest.zip",
-        "sha1": "ad03dc49bfacfd52c110b14104ea548b8a07e830"
+        "url": "https://dl.google.com/android/repository/commandlinetools-mac_arm64-17093898_latest.zip",
+        "sha1": "5b48dd166df0f8c1fd468a2420f1b763df069a9c"
       }
     },
     "packages": [
@@ -63,9 +63,9 @@
   },
   "jars": [
     {
-      "name": "r8-9.5.33.jar",
-      "url": "https://dl.google.com/dl/android/maven2/com/android/tools/r8/9.5.33/r8-9.5.33.jar",
-      "sha1": "746ec7e95900853c82ba8f8ea8c28c96fc5f4285",
+      "name": "r8-9.6.1.jar",
+      "url": "https://dl.google.com/dl/android/maven2/com/android/tools/r8/9.6.1/r8-9.6.1.jar",
+      "sha1": "ab5b173ddb79761a35954df0db4c3bc6f108960c",
       "purpose": "D8 used to build stock/helpers (aosp-academy stock build)"
     },
     {
@@ -84,9 +84,9 @@
       "purpose": "jadx command-line decompiler (the winget package is GUI-only)"
     },
     {
-      "name": "gradle-9.9.2-bin.zip",
-      "url": "https://services.gradle.org/distributions/gradle-9.9.2-bin.zip",
-      "sha256": "971fcd7150ca4ba04852c0b2ca0d2d0ab9468e14b03473eab19528809914c76b",
+      "name": "gradle-9.9.4-bin.zip",
+      "url": "https://services.gradle.org/distributions/gradle-9.9.4-bin.zip",
+      "sha256": "b2e9488498a2495d12f499d55c9a16fc48b1961ef051d384e13276e333de9f9b",
       "extractTo": "gradle",
       "purpose": "Gradle for aosp-academy new-app (it writes each new project's wrapper, pinned to the same version and checksum)"
     }
@@ -95,9 +95,9 @@
     "_note": "Optional tools for the prepared device (docs/apps/instrumentation.md, docs/device/stock.md). Downloaded into work/device-tools/, git-ignored. Bumping these is routine, unlike the inputs section. buildOnly entries are image-build inputs (the Fossify APKs built into aospacademy_arm64): only the build node downloads them (aosp-academy image inputs); setup skips them.",
     "downloads": [
       {
-        "name": "frida-server-17.27.4-android-arm64.xz",
-        "url": "https://github.com/frida/frida/releases/download/17.27.4/frida-server-17.27.4-android-arm64.xz",
-        "sha256": "a2007a0f3a8bcbbc3ee165b5d7904970a59b2a769310d751d68cfa405145432f",
+        "name": "frida-server-17.31.1-android-arm64.xz",
+        "url": "https://github.com/frida/frida/releases/download/17.31.1/frida-server-17.31.1-android-arm64.xz",
+        "sha256": "5ea825e7c352bb883a95acf9a18884655864f10db9428ccf42cc5035b09d04da",
         "extract": "frida-server",
         "purpose": "Frida agent that runs as root on the device; the PC-side frida-tools must be the same major.minor"
       },
@@ -149,27 +149,27 @@
         "buildOnly": true
       },
       {
-        "name": "org.fossify.documents_20.apk",
-        "url": "https://f-droid.org/repo/org.fossify.documents_20.apk",
-        "sha256": "ef50f14a68b6b63a263cb9681b0da9a56bbd5df1258087d0e20a841b5502b514",
+        "name": "org.fossify.documents_30.apk",
+        "url": "https://f-droid.org/repo/org.fossify.documents_30.apk",
+        "sha256": "448b5a6fb5a7b5814519174844b1c054d48ce200e9c3e4ae2dc3294ab0eabe5c",
         "signerSha256": "affdb124d3f4720c2f98dbca9eacba0514fba4306e20a2786c861c3c0d6ff292",
-        "purpose": "Fossify Documents Beta 1.2.1 (GPL-3.0-only), signed by Fossify, distributed by F-Droid: part of the Fossify suite bundled into the aospacademy_arm64 image. Hash and signer from F-Droid's signed index-v2.",
+        "purpose": "Fossify Documents Beta 1.2.2 (GPL-3.0-only), signed by Fossify, distributed by F-Droid: part of the Fossify suite bundled into the aospacademy_arm64 image. Hash and signer from F-Droid's signed index-v2.",
         "buildOnly": true
       },
       {
-        "name": "org.fossify.filemanager_16.apk",
-        "url": "https://f-droid.org/repo/org.fossify.filemanager_16.apk",
-        "sha256": "6e4656b8947966a2853681691bb0005e802ee89983fb141ec0f7186497dcd5f4",
+        "name": "org.fossify.filemanager_17.apk",
+        "url": "https://f-droid.org/repo/org.fossify.filemanager_17.apk",
+        "sha256": "ba653eade09420992b7d0168febf2bf2b7c0b5392c0c1199a5c2a752d20dc9f4",
         "signerSha256": "affdb124d3f4720c2f98dbca9eacba0514fba4306e20a2786c861c3c0d6ff292",
-        "purpose": "Fossify File Manager 1.6.4 (GPL-3.0-only), signed by Fossify, distributed by F-Droid: part of the Fossify suite bundled into the aospacademy_arm64 image. Hash and signer from F-Droid's signed index-v2.",
+        "purpose": "Fossify File Manager 1.6.5 (GPL-3.0-only), signed by Fossify, distributed by F-Droid: part of the Fossify suite bundled into the aospacademy_arm64 image. Hash and signer from F-Droid's signed index-v2.",
         "buildOnly": true
       },
       {
-        "name": "org.fossify.gallery_40.apk",
-        "url": "https://f-droid.org/repo/org.fossify.gallery_40.apk",
-        "sha256": "ff3e6122ccf1873620e9e8e374b9c9dec4d7eb3a8f42559135bd82562c65f41f",
+        "name": "org.fossify.gallery_50.apk",
+        "url": "https://f-droid.org/repo/org.fossify.gallery_50.apk",
+        "sha256": "2d330eda61579d2ae499bc2accab6e4d6bb77de96d2877ff90e481fac96e1b76",
         "signerSha256": "affdb124d3f4720c2f98dbca9eacba0514fba4306e20a2786c861c3c0d6ff292",
-        "purpose": "Fossify Gallery 1.14.2 (GPL-3.0-only), signed by Fossify, distributed by F-Droid: part of the Fossify suite bundled into the aospacademy_arm64 image. Hash and signer from F-Droid's signed index-v2.",
+        "purpose": "Fossify Gallery 1.14.3 (GPL-3.0-only), signed by Fossify, distributed by F-Droid: part of the Fossify suite bundled into the aospacademy_arm64 image. Hash and signer from F-Droid's signed index-v2.",
         "buildOnly": true
       },
       {
@@ -189,19 +189,19 @@
         "buildOnly": true
       },
       {
-        "name": "org.fossify.messages_26.apk",
-        "url": "https://f-droid.org/repo/org.fossify.messages_26.apk",
-        "sha256": "7077dae6613d7a9d775841c4c10be16e255f8af8d5152bc84a5e6984740b56e1",
+        "name": "org.fossify.messages_27.apk",
+        "url": "https://f-droid.org/repo/org.fossify.messages_27.apk",
+        "sha256": "76cb0756d22fae9b8b24683d550d7391963b9b856d331dd536f74de8bf628674",
         "signerSha256": "affdb124d3f4720c2f98dbca9eacba0514fba4306e20a2786c861c3c0d6ff292",
-        "purpose": "Fossify Messages 1.10.2 (GPL-3.0-only), signed by Fossify, distributed by F-Droid: part of the Fossify suite bundled into the aospacademy_arm64 image. Hash and signer from F-Droid's signed index-v2.",
+        "purpose": "Fossify Messages 1.10.3 (GPL-3.0-only), signed by Fossify, distributed by F-Droid: part of the Fossify suite bundled into the aospacademy_arm64 image. Hash and signer from F-Droid's signed index-v2.",
         "buildOnly": true
       },
       {
-        "name": "org.fossify.musicplayer_18.apk",
-        "url": "https://f-droid.org/repo/org.fossify.musicplayer_18.apk",
-        "sha256": "61fdf0bb71cb3a809960e59a5872030f16c799a0c0f285115a6f40f7fa5012c0",
+        "name": "org.fossify.musicplayer_19.apk",
+        "url": "https://f-droid.org/repo/org.fossify.musicplayer_19.apk",
+        "sha256": "bdc2adc4e75399838eebda71b53906902ab7db2df8674d9f8700bb85b17c7b92",
         "signerSha256": "affdb124d3f4720c2f98dbca9eacba0514fba4306e20a2786c861c3c0d6ff292",
-        "purpose": "Fossify Music Player 1.8.5 (GPL-3.0-only), signed by Fossify, distributed by F-Droid: part of the Fossify suite bundled into the aospacademy_arm64 image. Hash and signer from F-Droid's signed index-v2.",
+        "purpose": "Fossify Music Player 1.8.6 (GPL-3.0-only), signed by Fossify, distributed by F-Droid: part of the Fossify suite bundled into the aospacademy_arm64 image. Hash and signer from F-Droid's signed index-v2.",
         "buildOnly": true
       },
       {
@@ -229,16 +229,16 @@
         "buildOnly": true
       },
       {
-        "name": "org.fossify.voicerecorder_21.apk",
-        "url": "https://f-droid.org/repo/org.fossify.voicerecorder_21.apk",
-        "sha256": "1b3efb263bd152299aada8bb6ed3cca4a340425cd755472f7d799c9e0e024cc8",
+        "name": "org.fossify.voicerecorder_22.apk",
+        "url": "https://f-droid.org/repo/org.fossify.voicerecorder_22.apk",
+        "sha256": "4327681aa24a272d85b900344009ea9f4c04f2414e18eb2686c7ebf332a22d78",
         "signerSha256": "affdb124d3f4720c2f98dbca9eacba0514fba4306e20a2786c861c3c0d6ff292",
-        "purpose": "Fossify Voice Recorder Beta 1.7.4 (GPL-3.0-only), signed by Fossify, distributed by F-Droid: part of the Fossify suite bundled into the aospacademy_arm64 image. Hash and signer from F-Droid's signed index-v2.",
+        "purpose": "Fossify Voice Recorder Beta 1.7.5 (GPL-3.0-only), signed by Fossify, distributed by F-Droid: part of the Fossify suite bundled into the aospacademy_arm64 image. Hash and signer from F-Droid's signed index-v2.",
         "buildOnly": true
       }
     ],
     "frida": {
-      "version": "17.27.4",
+      "version": "17.31.1",
       "toolsVersion": "14.13.2",
       "_note": "pip pins for work/.venv-frida: frida==version (must match the server above), frida-tools==toolsVersion"
     },
@@ -324,9 +324,9 @@
   },
   "appTemplate": {
     "_comment": "aosp-academy new-app: the versions a new app project starts with. The project's own wrapper and build files pin them from then on.",
-    "gradle": "9.9.2",
-    "gradleSha256": "971fcd7150ca4ba04852c0b2ca0d2d0ab9468e14b03473eab19528809914c76b",
-    "agp": "9.5.2",
+    "gradle": "9.9.4",
+    "gradleSha256": "b2e9488498a2495d12f499d55c9a16fc48b1961ef051d384e13276e333de9f9b",
+    "agp": "9.5.3",
     "compileSdk": 37,
     "targetSdk": 37,
     "minSdk": 26,
