@@ -24,7 +24,7 @@ The image is built on the build node from source and inputs fetched there; none 
 
 | Project | By | Role |
 | --- | --- | --- |
-| [Android Open Source Project](https://source.android.com/) | Google and the AOSP contributors | The source the image is built from (`android-17.0.0_r1`), under Apache-2.0 |
+| [Android Open Source Project](https://source.android.com/) | Google and the AOSP contributors | The source the image is built from (`android-17.0.0_r2`), under Apache-2.0 |
 | [Generic System Images](https://developer.android.com/topic/generic-system-image/releases) | Google | The pinned GSI, booted first to test a release on this device before building it |
 | [Fossify](https://github.com/FossifyOrg) | Fossify | The 16 apps built into the image (GPL-3.0), the maintained successor of Simple Mobile Tools |
 | [F-Droid](https://f-droid.org/) | F-Droid | Distributes the Fossify APKs and their signed index; the F-Droid client is pinned for the stock system |

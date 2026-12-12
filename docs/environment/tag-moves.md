@@ -3,7 +3,7 @@
 The image is built from one AOSP release tag, pinned as `deviceTools.aosp.tag` in `toolchain.json`. Moving it to a newer tag brings a newer Android, a newer security patch level and a newer WebView (which otherwise ages with the tag). It is also the largest change this project makes: this project's product is a set of copies of upstream files and patches against upstream code, and every one of them has to be checked against the new release.
 
 !!! note "Release tags are rare"
-    Google has published AOSP source less often since 2025: `android-17.0.0_r1` is the "26Q2" release, and Android 17's later QPR releases exist only as Google's GSI binaries, not as source. A move is usually to a new major version, not a patch bump. If a newer source drop is close, waiting for it can save a second port, but step 0 is worth doing at once either way.
+    Google has published AOSP source less often since 2025: `android-17.0.0_r1` was the "26Q2" release and `android-17.0.0_r2` is QPR2 (December 2026). A move is usually to one of these few drops, not a monthly patch bump. If a newer source drop is close, waiting for it can save a second port, but step 0 is worth doing at once either way.
 
 ## Step 0: does Google's GSI run on this vendor?
 

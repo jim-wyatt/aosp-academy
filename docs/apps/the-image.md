@@ -8,7 +8,7 @@ The phone runs **the aosp-academy image**: an Android system built by this proje
 
 | | |
 | --- | --- |
-| Android | **17**, API level **37**, built from the AOSP tag `android-17.0.0_r1` (build id CP2A.260605.016, security patch 2026-06-05) |
+| Android | **17**, API level **37**, built from the AOSP tag `android-17.0.0_r2`, Android 17 QPR2 (build id CP4A.261205.010, security patch 2026-10-05: the date the `trunk_staging` release configuration sets, two months behind the tag's own 2026-12-05) |
 | Product | `aospacademy_arm64` (lunch target `aospacademy_arm64-trunk_staging-userdebug`); `ro.product.model` reads `aosp-academy on ARM64` |
 | Build type | **`userdebug`**, signed with AOSP's public test keys (`test-keys` in the fingerprint) |
 | ABI | `arm64-v8a` only (64-bit ARM) |
