@@ -253,9 +253,9 @@
       "terms": "https://developer.android.com/topic/generic-system-image/releases"
     },
     "aosp": {
-      "_note": "Source for building the image on a Linux build node (image/build/*.sh, docs/environment/image.md). The tag is the AOSP release of the same Android 17 drop as the pinned GSI binary above (android-17.0.0_r1 is CP2A.260605.016 per source.android.com/docs/setup/reference/build-numbers; the GSI binary is CP2A.260605.012), so what you build matches what was validated. Builds 1 to 9 came from android-16.0.0_r4 (BP4A.251205.006); Android 16 was dropped on 2026-11-19. The lunch target is verified against `lunch` after the first sync. treeDir is where the scripts put the tree (AOSP_DIR overrides it).",
+      "_note": "Source for building the image on a Linux build node (image/build/*.sh, docs/environment/image.md). The tag is the AOSP release of the same drop as the pinned GSI binary above: android-17.0.0_r2 is CP4A.261205.010 (Android 17 QPR2, API 37.2, security patch 2026-12-05), exactly the GSI's build, which passed step 0 on this phone on 2026-12-11. The move from android-17.0.0_r1 (CP2A.260605.016) upgraded the tree in place (treeDir unchanged) because the build node's disk can't hold a second tree; build 30's system.img is kept as the r1 rollback. Builds 1 to 9 came from android-16.0.0_r4 (BP4A.251205.006); Android 16 was dropped on 2026-11-19. The lunch target is verified against `lunch` after the first sync. treeDir is where the scripts put the tree (AOSP_DIR overrides it).",
       "manifest": "https://android.googlesource.com/platform/manifest",
-      "tag": "android-17.0.0_r1",
+      "tag": "android-17.0.0_r2",
       "lunch": "aospacademy_arm64-trunk_staging-userdebug",
       "treeDir": "~/aosp17"
     },
