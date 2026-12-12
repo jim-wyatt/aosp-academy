@@ -91,7 +91,7 @@ The `Signer #1 certificate SHA-256 digest` line identifies the signer. Your debu
 The Fossify apps in the image are pinned in `toolchain.json` with the SHA-256 of their signing certificate (`signerSha256`), taken from F-Droid's signed index, so you can check that the image carries the publisher's signature, unmodified:
 
 1. Pull Fossify Gallery as above.
-2. `apksigner verify --print-certs work/gallery.apk`, and compare the SHA-256 digest with the `signerSha256` of `org.fossify.gallery_40.apk` in `toolchain.json`. They match: the build copies the APKs in unmodified, with the publisher's signature intact.
+2. `apksigner verify --print-certs work/gallery.apk`, and compare the SHA-256 digest with the `signerSha256` of `org.fossify.gallery_50.apk` in `toolchain.json`. They match: the build copies the APKs in unmodified, with the publisher's signature intact.
 3. `aapt2 dump badging work/gallery.apk` shows its `targetSdkVersion`, which is below the image's API 37, as it is for most apps on any phone: Android runs each app with the behaviour of the API level it targets.
 4. Open it in `jadx-gui` and find the activity `aapt2` named as `launchable-activity`.
 
