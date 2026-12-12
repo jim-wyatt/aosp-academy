@@ -29,7 +29,7 @@ All `gsi` commands run from the repository root (`./aosp-academy`, or `.\aosp-ac
 
 ## The pinned GSI
 
-The pinned image is Google's official **AOSP arm64 GSI for Android 17**, build `CP2A.260605.012`, the stable release of the same Android 17 drop as the source tag this project builds its own image from (`deviceTools.gsi` in `toolchain.json` has the build id, URL and SHA-256). It is one generation above the stock Android 16 system and four above the Android 13 vendor layer, and it boots and runs the hardware on this phone ([below](#on-this-phone)).
+The pinned image is Google's official **AOSP arm64 GSI for Android 17**, build `CP4A.261205.010` (Android 17 QPR2), the same release as the source tag this project builds its own image from (`deviceTools.gsi` in `toolchain.json` has the build id, URL and SHA-256). It is one generation above the stock Android 16 system and four above the Android 13 vendor layer, and it boots and runs the hardware on this phone ([below](#on-this-phone)).
 
 Google publishes the GSI under [its GSI terms](https://developer.android.com/topic/generic-system-image/releases). The download asks you to accept them explicitly, the same way `aosp-academy setup` does for the SDK. It is not fetched by `setup`, because it's about 1 GB and behind those terms.
 

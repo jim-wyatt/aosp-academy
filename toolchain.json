@@ -243,19 +243,19 @@
       "_note": "pip pins for work/.venv-frida: frida==version (must match the server above), frida-tools==toolsVersion"
     },
     "gsi": {
-      "_note": "Google's AOSP arm64 GSI for Android 17, the stable release of the same drop as the source tag below; booted through DSU by aosp-academy gsi (docs/device/dsu.md) and run on this device on 2026-11-19 (step 0 of the tag move, docs/environment/tag-moves.md). Not fetched by the bootstrap: the download is ~1 GB and behind Google's terms, which the script asks you to accept. Until 2026-11-19 this was the Android 16 GSI BP4A.251205.006 (sha256 2171cf0e...).",
-      "name": "aosp_arm64-exp-CP2A.260605.012-15430684-8e545e1e.zip",
-      "url": "https://dl.google.com/developers/android/cinnamonbun/images/gsi/aosp_arm64-exp-CP2A.260605.012-15430684-8e545e1e.zip",
-      "sha256": "8e545e1e1e977c3b43b4e54a3af463f3e7d1c3177b120e772138334e15f48f75",
-      "build": "CP2A.260605.012",
+      "_note": "Google's AOSP arm64 GSI for Android 17 QPR2, the stable release of the same drop as AOSP tag android-17.0.0_r2 (CP4A.261205.010, API 37.2); booted through DSU by aosp-academy gsi (docs/device/dsu.md) for step 0 of the r2 tag move (docs/environment/tag-moves.md). Not fetched by the bootstrap: the download is ~1 GB and behind Google's terms, which the script asks you to accept. Until 2026-12-11 this was the Android 17 GSI CP2A.260605.012 (sha256 8e545e1e...), paired with android-17.0.0_r1; before 2026-11-19, the Android 16 GSI BP4A.251205.006 (sha256 2171cf0e...).",
+      "name": "aosp_arm64-exp-CP4A.261205.010-16984108-d7a143cd.zip",
+      "url": "https://dl.google.com/developers/android/cinnamonbun/images/gsi/aosp_arm64-exp-CP4A.261205.010-16984108-d7a143cd.zip",
+      "sha256": "d7a143cd766466469078c68bad82ab4e97d0276b4c6da5059875692108ce98db",
+      "build": "CP4A.261205.010",
       "android": "17",
-      "securityPatch": "2026-06",
+      "securityPatch": "2026-12",
       "terms": "https://developer.android.com/topic/generic-system-image/releases"
     },
     "aosp": {
-      "_note": "Source for building the image on a Linux build node (image/build/*.sh, docs/environment/image.md). The tag is the AOSP release of the same Android 17 drop as the pinned GSI binary above (android-17.0.0_r1 is CP2A.260605.016 per source.android.com/docs/setup/reference/build-numbers; the GSI binary is CP2A.260605.012), so what you build matches what was validated. Builds 1 to 9 came from android-16.0.0_r4 (BP4A.251205.006); Android 16 was dropped on 2026-11-19. The lunch target is verified against `lunch` after the first sync. treeDir is where the scripts put the tree (AOSP_DIR overrides it).",
+      "_note": "Source for building the image on a Linux build node (image/build/*.sh, docs/environment/image.md). The tag is the AOSP release of the same drop as the pinned GSI binary above: android-17.0.0_r2 is CP4A.261205.010 (Android 17 QPR2, API 37.2, security patch 2026-12-05), exactly the GSI's build, which passed step 0 on this phone on 2026-12-11. The move from android-17.0.0_r1 (CP2A.260605.016) upgraded the tree in place (treeDir unchanged) because the build node's disk can't hold a second tree; build 30's system.img is kept as the r1 rollback. Builds 1 to 9 came from android-16.0.0_r4 (BP4A.251205.006); Android 16 was dropped on 2026-11-19. The lunch target is verified against `lunch` after the first sync. treeDir is where the scripts put the tree (AOSP_DIR overrides it).",
       "manifest": "https://android.googlesource.com/platform/manifest",
-      "tag": "android-17.0.0_r1",
+      "tag": "android-17.0.0_r2",
       "lunch": "aospacademy_arm64-trunk_staging-userdebug",
       "treeDir": "~/aosp17"
     },

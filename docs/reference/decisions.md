@@ -8,7 +8,7 @@ The decisions that shape the image and the project, with the reasons behind them
 
 ### Android 17 only
 
-**Decided** (the user): the image is built from **`android-17.0.0_r1`** (`CP2A.260605.016`), and the pinned Google GSI is the Android 17 `CP2A.260605.012`. No other release is built.
+**Decided** (the user): the image is built from **`android-17.0.0_r2`** (`CP4A.261205.010`, Android 17 QPR2), and the pinned Google GSI is the same release, `CP4A.261205.010`. No other release is built. (Moved from `android-17.0.0_r1` in December 2026, after Google's QPR2 GSI passed step 0 on the phone.)
 
 **Why:** the risk that matters is the vendor layer, which is Android 13 (VNDK 33, VINTF target level 7). Google's Android 17 GSI boots on this vendor with the full hardware list, so Android 17 is known to run here. Keeping a second tree and a second branch for an older release costs more than it protects. How to move to a later release is in [move to a new AOSP release](../environment/tag-moves.md).
 

@@ -69,10 +69,10 @@ Every term the docs use, in plain language.
 ### Building Android
 
 **AOSP (Android Open Source Project)**
-: The open-source code of Android itself, published by Google: the framework, system services, system apps and build system. This project builds its image from AOSP release `android-17.0.0_r1`.
+: The open-source code of Android itself, published by Google: the framework, system services, system apps and build system. This project builds its image from AOSP release `android-17.0.0_r2`.
 
 **Release tag**
-: A named snapshot of the whole AOSP source, such as `android-17.0.0_r1`. Moving the image to a newer one is a project of its own. [More](../environment/tag-moves.md).
+: A named snapshot of the whole AOSP source, such as `android-17.0.0_r2`. Moving the image to a newer one is a project of its own. [More](../environment/tag-moves.md).
 
 **`repo`**
 : Google's tool for checking out AOSP, which is hundreds of git repositories (projects) described by one manifest.

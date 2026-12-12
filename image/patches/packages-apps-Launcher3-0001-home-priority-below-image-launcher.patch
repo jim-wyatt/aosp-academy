@@ -1,8 +1,8 @@
-diff --git a/quickstep/AndroidManifest-launcher.xml b/quickstep/AndroidManifest-launcher.xml
-index d6aa886..58c51eb 100644
---- a/quickstep/AndroidManifest-launcher.xml
-+++ b/quickstep/AndroidManifest-launcher.xml
-@@ -54,7 +54,9 @@
+diff --git a/AndroidManifest.xml b/AndroidManifest.xml
+index 359db45..12e0162 100644
+--- a/AndroidManifest.xml
++++ b/AndroidManifest.xml
+@@ -64,7 +64,9 @@
              android:taskAffinity=""
              android:exported="true"
              android:enabled="true">
