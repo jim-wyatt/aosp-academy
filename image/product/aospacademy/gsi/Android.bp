@@ -49,6 +49,10 @@ android_filesystem_defaults {
     symlinks: aospacademy_gsi_symlinks,
     dirs: ["cache"],
     deps: [
+        // base_system: new in android-17.0.0_r2 (installed only in GSI targets; product modules
+        // override it elsewhere)
+        "charger",
+
         // gsi_system_ext: handheld packages
         "Launcher3QuickStep",
         "Provision",
@@ -77,7 +81,8 @@ android_filesystem_defaults {
         "LatinIME",
         "apns-full-conf.xml",
         "frameworks-base-overlays",
-        "preinstalled-packages-base-product.xml", // new in android-17.0.0_r1
+        // preinstalled-packages-base-product.xml: added in android-17.0.0_r1, dropped from the
+        // GSI list in android-17.0.0_r2
 
         // New in android-17.0.0_r1 (gsi_release.mk adds them for devices that shipped at API 34
         // or older; this vendor is API 33).

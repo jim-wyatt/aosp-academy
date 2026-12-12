@@ -37,6 +37,9 @@ PRODUCT_DEVICE := generic_arm64
 PRODUCT_BRAND := Android
 PRODUCT_MODEL := aosp-academy on ARM64
 PRODUCT_NO_BIONIC_PAGE_SIZE_MACRO := true
+# New in android-17.0.0_r2's aosp_arm64.mk: ART's userfaultfd-based garbage collector. Google's
+# r2 GSI, which has it, ran on this phone's 5.15 kernel in step 0 (2026-12-11).
+PRODUCT_ENABLE_UFFD_GC := true
 
 # --- this project's changes --------------------------------------------------------------------
 
